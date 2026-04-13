@@ -1,19 +1,19 @@
 {
     "mappings": [
-      "/content/citisignal-one-lpb/:/",
-      "/content/citisignal-one-lpb/configuration:/.helix/config.json",
-      "/content/citisignal-one-lpb/metadata:/metadata.json",
-      "/content/citisignal-one-lpb/configs:/configs.json",
-      "/content/citisignal-one-lpb/configs-stage:/configs-stage.json",
-      "/content/citisignal-one-lpb/configs-dev:/configs-dev.json",
-      "/content/citisignal-one-lpb/redirects:/redirects.json",
-      "/content/citisignal-one-lpb/placeholders:/placeholders.json",
-      "/content/citisignal-one-lpb/products/recommended-products:/products/recommended-products.json",
-      "/content/citisignal-one-lpb/enrichment/enrichment:/enrichment/enrichment.json",
-      "/content/dam/citisignal/images/products/:/images/products/"
+      "/content/johnnichols/xwlkCiti-1776094883692/:/",
+      "/content/johnnichols/xwlkCiti-1776094883692/configuration:/.helix/config.json",
+      "/content/johnnichols/xwlkCiti-1776094883692/metadata:/metadata.json",
+      "/content/johnnichols/xwlkCiti-1776094883692/configs:/configs.json",
+      "/content/johnnichols/xwlkCiti-1776094883692/configs-stage:/configs-stage.json",
+      "/content/johnnichols/xwlkCiti-1776094883692/configs-dev:/configs-dev.json",
+      "/content/johnnichols/xwlkCiti-1776094883692/redirects:/redirects.json",
+      "/content/johnnichols/xwlkCiti-1776094883692/placeholders:/placeholders.json",
+      "/content/johnnichols/xwlkCiti-1776094883692/products/recommended-products:/products/recommended-products.json",
+      "/content/johnnichols/xwlkCiti-1776094883692/enrichment/enrichment:/enrichment/enrichment.json",
+      "/content/johnnichols/xwlkCiti-1776094883692/images/products/:/images/products/"
     ],
     "includes": [
-      "/content/citisignal-one-lpb",
+      "/content/johnnichols/xwlkCiti-1776094883692",
       "/content/dam/citisignal/images/products/"
     ]
 }
